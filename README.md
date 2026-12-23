@@ -14,7 +14,7 @@
   <a href="#world-id-on-solana">World ID on Solana</a>
 </p>
 
-Dexter is the first to split the account from the key. A [Dexter Account](https://dexter.cash) keeps one address, its balance and its open commitments while the keys, people and software that operate it are replaced. The current Account programs run on Solana devnet, and the [evidence library](https://github.com/Dexter-DAO/dexter-article-evidence) holds their test records through December 22, 2026.
+Dexter is the first to split the account from the key. A [Dexter Account](https://dexter.cash) keeps one address, its balance and its open commitments while the keys, people and software that operate it are replaced. The current Account programs run on Solana devnet, and the [evidence library](https://github.com/Dexter-DAO/dexter-article-evidence) holds Dexter's dated test records from November 6 through December 22, 2026.
 
 ## Financing a job
 
